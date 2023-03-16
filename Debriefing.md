@@ -41,6 +41,9 @@ Beheerders
 Relatie met andere projecten
 Er zijn in dit project geen relaties met andere projecten.
 
+# Feedback
+wij hebben positive feedback gekregen op de debriefing. De informatie was goed samengevat.
+
 
 
 
